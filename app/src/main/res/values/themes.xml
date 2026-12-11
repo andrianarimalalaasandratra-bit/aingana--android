@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Aingana" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#111b0d</item>
+        <item name="android:statusBarColor">#111b0d</item>
+        <item name="android:navigationBarColor">#111b0d</item>
+    </style>
+</resources>
